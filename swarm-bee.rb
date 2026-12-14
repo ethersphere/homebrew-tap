@@ -5,12 +5,12 @@
 class SwarmBee < Formula
   desc "Ethereum Swarm node"
   homepage "https://swarm.ethereum.org/"
-  version "2.8.3"
+  version "2.8.4"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/ethersphere/bee/releases/download/v2.8.3/bee-darwin-amd64.tar.gz"
-    sha256 "030cad3a9d11096f2df0800de8f2eff18ecbf7a2c6b64bef31a13a611bb6ebdd"
+    url "https://github.com/ethersphere/bee/releases/download/v2.8.4/bee-darwin-amd64.tar.gz"
+    sha256 "f00b3063851a9cb9dcc665f416979cb47f020c443ba5ab8ff442a22450f57168"
 
     define_method(:install) do
       (etc/"swarm-bee").mkpath
@@ -20,8 +20,8 @@ class SwarmBee < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/ethersphere/bee/releases/download/v2.8.3/bee-darwin-arm64.tar.gz"
-    sha256 "a62456f5e2c08efc246e40619599fc0404de2c2c682b1ff07722c5fc09eead09"
+    url "https://github.com/ethersphere/bee/releases/download/v2.8.4/bee-darwin-arm64.tar.gz"
+    sha256 "7df40c8c4b364351bf801f0e95e53b3da2bff1df95117f691007a43d947b46d9"
 
     define_method(:install) do
       (etc/"swarm-bee").mkpath
